@@ -26,8 +26,8 @@
 		"eslint-config-prettier": "^10.1.9",
 		"eslint-plugin-prettier": "^5.5.7",
 		"lint-staged": "^17.6.3",
-		"prettier": "^3.10.1",
-		"tsdown": "^0.23.7",
+		"prettier": "^3.10.2",
+		"tsdown": "^0.23.8",
 		"typescript": "^6.0.3"
 	},
 	"commitlint": {
