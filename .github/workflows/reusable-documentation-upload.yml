@@ -32,7 +32,7 @@ on:
         required: false
         type: string
       node-version:
-        description: The version of Node.js to use (default `20`)
+        description: The version of Node.js to use (default `24`)
         required: false
         default: 24
         type: number
