@@ -25,9 +25,9 @@
 		"eslint-config-neon": "^0.5.4",
 		"eslint-config-prettier": "^10.2.0",
 		"eslint-plugin-prettier": "^5.5.7",
-		"lint-staged": "^17.7.0",
-		"prettier": "^3.10.2",
-		"tsdown": "^0.23.10",
+		"lint-staged": "^17.7.1",
+		"prettier": "^3.10.3",
+		"tsdown": "^0.23.13",
 		"typescript": "^6.0.3"
 	},
 	"commitlint": {
